@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deepak Ranjan Mahalik — IT Service Delivery Leader &amp; Generative AI Architect</title>
+<meta name="description" content="Deepak Ranjan Mahalik — IT Service Delivery Leader and Generative AI / Agentic AI Architect. 15+ years leading global service operations and building RAG and agentic AI systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0B0F17;
+    --surface:#121826;
+    --surface-2:#171F2E;
+    --ink:#EDF1F7;
+    --ink-muted:#94A3B8;
+    --ink-faint:#5E6B82;
+    --accent:#34D399;
+    --accent-ink:#04321F;
+    --accent-soft:rgba(52,211,153,0.12);
+    --accent2:#F2B155;
+    --accent2-ink:#3A2404;
+    --accent2-soft:rgba(242,177,85,0.12);
+    --hairline:rgba(255,255,255,0.09);
+    --hairline-strong:rgba(255,255,255,0.16);
+    --shadow-md:0 20px 50px -20px rgba(0,0,0,0.55);
+    --font-display:'Space Grotesk', sans-serif;
+    --font-body:'Inter', sans-serif;
+    --font-mono:'IBM Plex Mono', monospace;
+    --maxw:1040px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+  }
+  @keyframes fadeInUp{
+    from{ opacity:0; transform:translateY(16px); }
+    to{ opacity:1; transform:none; }
+  }
+  .fade-in{ animation:fadeInUp 0.7s cubic-bezier(.2,.7,.3,1) both; }
+
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{ color:var(--accent); }
+  a:focus-visible, button:focus-visible, summary:focus-visible{
+    outline:2px solid var(--accent);
+    outline-offset:3px;
+  }
+  img{ max-width:100%; display:block; }
+
+  .bg-grid{
+    position:fixed;
+    inset:0;
+    background-image:
+      linear-gradient(var(--hairline) 1px, transparent 1px),
+      linear-gradient(90deg, var(--hairline) 1px, transparent 1px);
+    background-size:64px 64px;
+    opacity:0.5;
+    z-index:-2;
+    mask-image:radial-gradient(ellipse 900px 600px at 50% 0%, black, transparent 75%);
+  }
+  .bg-glow{
+    position:fixed;
+    top:-260px;
+    right:-220px;
+    width:640px;
+    height:640px;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(52,211,153,0.16) 0%, rgba(242,177,85,0.09) 45%, transparent 72%);
+    z-index:-1;
+    pointer-events:none;
+  }
+
+  .wrap{ max-width:var(--maxw); margin:0 auto; padding:0 28px; }
+
+  header.nav{
+    position:sticky;
+    top:0;
+    z-index:20;
+    background:rgba(11,15,23,0.82);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--hairline);
+  }
+  .nav-inner{
+    max-width:var(--maxw);
+    margin:0 auto;
+    padding:16px 28px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .nav-mark{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    font-family:var(--font-mono);
+    font-size:13px;
+    color:var(--ink);
+    text-decoration:none;
+  }
+  .nav-mark .badge{
+    width:26px;
+    height:26px;
+    border-radius:7px;
+    background:linear-gradient(135deg, var(--accent) 0%, var(--accent2) 130%);
+    color:#0B0F17;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:11.5px;
+  }
+  .nav-links{
+    display:flex;
+    gap:22px;
+    list-style:none;
+    margin:0;
+    padding:0;
+  }
+  .nav-links a{
+    font-family:var(--font-mono);
+    font-size:12px;
+    letter-spacing:0.03em;
+    text-decoration:none;
+    color:var(--ink-muted);
+    text-transform:uppercase;
+  }
+  .nav-links a:hover{ color:var(--accent); }
+  .nav-cta{
+    font-family:var(--font-mono);
+    font-size:11.5px;
+    text-decoration:none;
+    color:var(--bg);
+    background:var(--accent);
+    padding:8px 14px;
+    border-radius:7px;
+    white-space:nowrap;
+  }
+  .nav-cta:hover{ opacity:0.88; }
+  @media (max-width:780px){
+    .nav-links{ display:none; }
+  }
+  @media (max-width:560px){
+    .nav-inner{ padding:14px 20px; }
+    .nav-mark .name-text{ display:none; }
+  }
+
+  .hero{
+    padding:88px 0 64px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-watermark{
+    position:absolute;
+    top:-40px;
+    right:-10px;
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:260px;
+    line-height:1;
+    color:#fff;
+    opacity:0.025;
+    letter-spacing:-0.04em;
+    pointer-events:none;
+    z-index:0;
+    user-select:none;
+  }
+  @media (max-width:560px){ .hero-watermark{ font-size:150px; top:-10px; } }
+  .hero > *{ position:relative; z-index:1; }
+
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin:0 0 18px;
+  }
+  .hero-top{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-bottom:26px;
+  }
+  .avatar-ring{
+    width:76px;
+    height:76px;
+    border-radius:50%;
+    background:linear-gradient(135deg, var(--accent), var(--accent2));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+  }
+  .avatar-ring span{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:var(--bg);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:22px;
+    color:var(--ink);
+  }
+  h1.name{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:clamp(2.1rem, 4.6vw, 3.2rem);
+    line-height:1.05;
+    letter-spacing:-0.01em;
+    margin:0 0 12px;
+  }
+  .highlight{
+    background-image:linear-gradient(transparent 60%, var(--accent2-soft) 60%);
+    padding:0 2px;
+  }
+  .role-line{
+    font-family:var(--font-display);
+    font-weight:500;
+    font-size:clamp(1.05rem, 2.3vw, 1.3rem);
+    color:var(--ink-muted);
+    margin:0 0 28px;
+    max-width:660px;
+  }
+
+  .status-row{ display:flex; flex-wrap:wrap; gap:12px; margin-bottom:28px; }
+  .status-chip{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    border:1px solid var(--hairline-strong);
+    border-radius:999px;
+    padding:9px 18px 9px 14px;
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    color:var(--ink);
+    transition:transform 0.2s ease;
+  }
+  .status-chip:hover{ transform:translateY(-1px); }
+  .status-chip.ops{ background:var(--accent-soft); }
+  .status-chip.ai{ background:var(--accent2-soft); }
+  .dot{ width:8px; height:8px; border-radius:50%; background:var(--accent); position:relative; flex-shrink:0; }
+  .status-chip.ai .dot{ background:var(--accent2); }
+  .status-chip.ai .dot::after{ border-color:var(--accent2); }
+  .dot::after{
+    content:'';
+    position:absolute;
+    inset:-4px;
+    border-radius:50%;
+    border:1px solid var(--accent);
+    opacity:0.5;
+    animation:ping 2.4s ease-out infinite;
+  }
+  @keyframes ping{
+    0%{ transform:scale(0.6); opacity:0.6; }
+    100%{ transform:scale(1.9); opacity:0; }
+  }
+  .label-muted{ color:var(--ink-muted); }
+
+  .summary{ max-width:660px; color:#CBD5E1; font-size:1.03rem; margin:0 0 32px; }
+
+  .badge-row{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:34px; }
+  .cred-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    font-family:var(--font-mono);
+    font-size:11.5px;
+    color:var(--ink-muted);
+    border:1px solid var(--hairline);
+    border-radius:7px;
+    padding:7px 12px;
+    background:var(--surface);
+  }
+
+  .hero-cta-row{ display:flex; flex-wrap:wrap; gap:12px; margin-bottom:36px; }
+  .btn{
+    font-family:var(--font-mono);
+    font-size:13px;
+    text-decoration:none;
+    padding:12px 22px;
+    border-radius:9px;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    transition:transform 0.2s ease, opacity 0.2s ease;
+  }
+  .btn:hover{ transform:translateY(-1px); }
+  .btn-primary{ background:var(--accent); color:#04150E; }
+  .btn-primary:hover{ opacity:0.9; }
+  .btn-ghost{ border:1px solid var(--hairline-strong); color:var(--ink); }
+  .btn-ghost:hover{ border-color:var(--accent); color:var(--accent); }
+
+  .contact-row{ display:flex; flex-wrap:wrap; gap:8px 18px; font-family:var(--font-mono); font-size:13px; }
+  .contact-row a{ text-decoration:none; color:var(--ink); border-bottom:1px solid var(--hairline); padding-bottom:1px; transition:color 0.2s ease, border-color 0.2s ease; }
+  .contact-row a:hover{ color:var(--accent); border-color:var(--accent); }
+
+  .stats-strip{
+    border-top:1px solid var(--hairline);
+    border-bottom:1px solid var(--hairline);
+    background:var(--surface);
+  }
+  .stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    max-width:var(--maxw);
+    margin:0 auto;
+  }
+  @media (max-width:720px){ .stats-grid{ grid-template-columns:repeat(2, 1fr); } }
+  .stat-cell{
+    padding:28px 24px;
+    border-right:1px solid var(--hairline);
+    text-align:center;
+  }
+  .stat-cell:last-child{ border-right:none; }
+  @media (max-width:720px){ .stat-cell:nth-child(2n){ border-right:none; } .stat-cell{ border-bottom:1px solid var(--hairline); } }
+  .stat-num{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:1.9rem;
+    color:var(--ink);
+  }
+  .stat-num.a{ color:var(--accent); }
+  .stat-num.b{ color:var(--accent2); }
+  .stat-label{ font-family:var(--font-mono); font-size:12px; color:var(--ink-muted); margin-top:4px; }
+
+  section{ padding:80px 0; }
+  .section-label{
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--ink-muted);
+    margin:0 0 16px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .section-label::before{ content:''; width:18px; height:2px; background:var(--accent); display:inline-block; }
+  h2.section-title{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:clamp(1.6rem, 3vw, 2.1rem);
+    margin:0 0 14px;
+  }
+  .section-intro{ color:var(--ink-muted); max-width:640px; margin:0 0 42px; font-size:15px; }
+
+  .about-grid{ display:grid; grid-template-columns:1.3fr 1fr; gap:48px; align-items:start; }
+  @media (max-width:760px){ .about-grid{ grid-template-columns:1fr; } }
+  .about-copy p{ color:#CBD5E1; font-size:15px; margin:0 0 16px; }
+  .about-fact-list{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px; }
+  .about-fact-list li{
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+    font-size:14px;
+    color:var(--ink-muted);
+    border-top:1px solid var(--hairline);
+    padding-top:14px;
+  }
+  .about-fact-list li:first-child{ border-top:none; padding-top:0; }
+  .about-fact-list .dotmark{ width:6px; height:6px; border-radius:50%; background:var(--accent); margin-top:7px; flex-shrink:0; }
+
+  .expertise-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; }
+  @media (max-width:860px){ .expertise-grid{ grid-template-columns:repeat(2, 1fr); } }
+  @media (max-width:560px){ .expertise-grid{ grid-template-columns:1fr; } }
+  .expertise-card{
+    background:var(--surface);
+    border:1px solid var(--hairline);
+    border-radius:14px;
+    padding:24px 22px;
+    transition:transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .expertise-card:hover{ transform:translateY(-3px); border-color:var(--hairline-strong); box-shadow:var(--shadow-md); }
+  .expertise-icon{
+    width:38px; height:38px;
+    border-radius:9px;
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom:16px;
+    background:var(--accent-soft);
+    color:var(--accent);
+  }
+  .expertise-card:nth-child(even) .expertise-icon{ background:var(--accent2-soft); color:var(--accent2); }
+  .expertise-card h3{ font-family:var(--font-display); font-weight:600; font-size:1.02rem; margin:0 0 8px; }
+  .expertise-card p{ font-size:13.5px; color:var(--ink-muted); margin:0 0 14px; line-height:1.55; }
+  .tag-row{ display:flex; flex-wrap:wrap; gap:6px; }
+  .tag{ font-family:var(--font-mono); font-size:10.5px; color:var(--ink-muted); border:1px solid var(--hairline); padding:3px 8px; border-radius:5px; }
+
+  .process-row{ display:flex; flex-direction:column; }
+  .process-step{
+    display:grid;
+    grid-template-columns:64px 1fr;
+    gap:20px;
+    padding:22px 0;
+    border-top:1px solid var(--hairline);
+  }
+  .process-step:first-child{ border-top:none; }
+  .process-num{ font-family:var(--font-mono); font-size:13px; color:var(--accent); }
+  .process-step h3{ font-family:var(--font-display); font-weight:600; font-size:1.05rem; margin:0 0 6px; }
+  .process-step p{ font-size:14px; color:var(--ink-muted); margin:0; max-width:560px; }
+
+  .timeline{ position:relative; padding-left:28px; border-left:1px solid var(--hairline); }
+  .role{ position:relative; padding-bottom:44px; }
+  .role:last-child{ padding-bottom:4px; }
+  .role::before{
+    content:'';
+    position:absolute;
+    left:-33px; top:6px;
+    width:10px; height:10px;
+    border-radius:50%;
+    background:var(--accent);
+    box-shadow:0 0 0 4px var(--accent-soft);
+  }
+  .role:nth-child(even)::before{ background:var(--accent2); box-shadow:0 0 0 4px var(--accent2-soft); }
+  .role-dates{ font-family:var(--font-mono); font-size:12.5px; color:var(--accent); margin:0 0 4px; }
+  .role-title{ font-family:var(--font-display); font-weight:600; font-size:1.15rem; margin:0 0 2px; }
+  .role-org{ font-size:14px; color:var(--ink-muted); margin:0 0 14px; }
+  .role ul{ margin:0; padding-left:18px; }
+  .role li{ font-size:14.5px; color:#CBD5E1; margin-bottom:8px; line-height:1.55; }
+
+  .projects{ display:flex; flex-direction:column; gap:20px; }
+  .project-card{
+    background:var(--surface);
+    border:1px solid var(--hairline);
+    border-radius:14px;
+    padding:26px 28px;
+    transition:transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  .project-card:hover{ transform:translateY(-3px); box-shadow:var(--shadow-md); border-color:var(--hairline-strong); }
+  .project-title{ font-family:var(--font-display); font-weight:600; font-size:1.15rem; margin:0 0 4px; }
+  .project-meta{ font-family:var(--font-mono); font-size:12px; color:var(--ink-muted); margin:0 0 16px; }
+  .project-card ul{ margin:0; padding-left:18px; }
+  .project-card li{ font-size:14.5px; margin-bottom:8px; line-height:1.55; color:#CBD5E1; }
+  .stack-row{ margin-top:16px; padding-top:14px; border-top:1px solid var(--hairline); display:flex; flex-wrap:wrap; gap:8px; }
+  .stack-tag{ font-family:var(--font-mono); font-size:11.5px; color:var(--accent); background:var(--accent-soft); padding:4px 10px; border-radius:5px; }
+  .stack-tag.alt{ color:var(--accent2); background:var(--accent2-soft); }
+
+  .toolbox-grid{ display:grid; grid-template-columns:repeat(2, 1fr); gap:16px; }
+  @media (max-width:700px){ .toolbox-grid{ grid-template-columns:1fr; } }
+  .toolbox-card{ border:1px solid var(--hairline); border-radius:12px; padding:20px 22px; background:var(--surface); }
+  .toolbox-card h3{ font-family:var(--font-mono); font-size:12.5px; text-transform:uppercase; letter-spacing:0.03em; color:var(--accent); margin:0 0 12px; }
+  .toolbox-card:nth-child(even) h3{ color:var(--accent2); }
+  .toolbox-card .tag-row{ gap:8px; }
+  .toolbox-card .tag{ font-size:11.5px; padding:5px 10px; }
+
+  .cert-grid{ display:grid; grid-template-columns:repeat(2, 1fr); gap:18px; }
+  @media (max-width:700px){ .cert-grid{ grid-template-columns:1fr; } }
+  .cert-card{ display:flex; gap:16px; border:1px solid var(--hairline); border-radius:12px; padding:20px 22px; background:var(--surface); }
+  .cert-icon{ width:40px; height:40px; border-radius:9px; background:var(--accent-soft); color:var(--accent); display:flex; align-items:center; justify-content:center; flex-shrink:0; font-family:var(--font-display); font-weight:700; font-size:13px; }
+  .cert-card:nth-child(even) .cert-icon{ background:var(--accent2-soft); color:var(--accent2); }
+  .cert-card h3{ font-size:15px; font-weight:600; margin:0 0 4px; }
+  .cert-card p{ font-size:13px; color:var(--ink-muted); margin:0 0 4px; }
+  .cert-date{ font-family:var(--font-mono); font-size:11.5px; color:var(--accent); }
+
+  .testi-grid{ display:grid; grid-template-columns:repeat(2, 1fr); gap:18px; }
+  @media (max-width:700px){ .testi-grid{ grid-template-columns:1fr; } }
+  .testi-card{
+    border:1px dashed var(--hairline-strong);
+    border-radius:12px;
+    padding:24px;
+    background:transparent;
+  }
+  .testi-quote{ font-size:14.5px; color:var(--ink-muted); font-style:italic; margin:0 0 16px; line-height:1.6; }
+  .testi-who{ font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); }
+  .placeholder-note{
+    display:inline-block;
+    margin-top:14px;
+    font-family:var(--font-mono);
+    font-size:11px;
+    color:var(--accent2);
+    background:var(--accent2-soft);
+    padding:4px 10px;
+    border-radius:5px;
+  }
+
+  .writing-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+  @media (max-width:860px){ .writing-grid{ grid-template-columns:1fr; } }
+  .write-card{ border:1px dashed var(--hairline-strong); border-radius:12px; padding:20px; }
+  .write-card h3{ font-size:14.5px; font-weight:600; margin:0 0 8px; }
+  .write-card p{ font-size:13px; color:var(--ink-muted); margin:0; }
+
+  .faq-list{ display:flex; flex-direction:column; gap:10px; max-width:760px; }
+  .faq-item{ border:1px solid var(--hairline); border-radius:10px; padding:4px 20px; background:var(--surface); }
+  .faq-item summary{
+    cursor:pointer;
+    list-style:none;
+    padding:16px 0;
+    font-family:var(--font-display);
+    font-weight:500;
+    font-size:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+  }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary::after{
+    content:'+';
+    font-family:var(--font-mono);
+    font-size:18px;
+    color:var(--accent);
+    flex-shrink:0;
+    transition:transform 0.2s ease;
+  }
+  .faq-item[open] summary::after{ transform:rotate(45deg); }
+  .faq-item p{ margin:0 0 18px; font-size:14px; color:var(--ink-muted); line-height:1.6; }
+
+  .contact-grid{ display:grid; grid-template-columns:1fr 1.1fr; gap:44px; }
+  @media (max-width:780px){ .contact-grid{ grid-template-columns:1fr; } }
+  .contact-info-list{ display:flex; flex-direction:column; gap:16px; margin:0 0 28px; }
+  .contact-info-row{ display:flex; flex-direction:column; gap:2px; border-top:1px solid var(--hairline); padding-top:14px; }
+  .contact-info-row:first-child{ border-top:none; padding-top:0; }
+  .contact-info-label{ font-family:var(--font-mono); font-size:11.5px; text-transform:uppercase; letter-spacing:0.03em; color:var(--ink-faint); }
+  .contact-info-value{ font-size:15px; color:var(--ink); }
+  .contact-info-value a{ color:var(--ink); text-decoration:none; }
+  .contact-info-value a:hover{ color:var(--accent); }
+
+  .field{ margin-bottom:16px; }
+  .field label{ display:block; font-family:var(--font-mono); font-size:11.5px; text-transform:uppercase; letter-spacing:0.03em; color:var(--ink-muted); margin-bottom:6px; }
+  .field input, .field textarea{
+    width:100%;
+    background:var(--surface);
+    border:1px solid var(--hairline);
+    border-radius:8px;
+    padding:11px 14px;
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:14px;
+  }
+  .field input:focus, .field textarea:focus{ outline:none; border-color:var(--accent); }
+  .field textarea{ resize:vertical; min-height:110px; }
+  .form-note{ font-size:12px; color:var(--ink-faint); margin-top:6px; }
+
+  footer{ border-top:1px solid var(--hairline); padding:44px 0 40px; background:var(--surface); }
+  .footer-inner{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+  .footer-note{ font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); }
+  .to-top{
+    font-family:var(--font-mono);
+    font-size:12px;
+    text-decoration:none;
+    color:var(--ink-muted);
+    border:1px solid var(--hairline);
+    border-radius:999px;
+    padding:8px 16px;
+    transition:all 0.2s ease;
+  }
+  .to-top:hover{ color:var(--bg); border-color:var(--accent); background:var(--accent); }
+</style>
+</head>
+<body>
+
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-mark"><span class="badge">DM</span><span class="name-text">Deepak Mahalik</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" id="top">
+      <span class="hero-watermark" aria-hidden="true">DM</span>
+
+      <div class="hero-top fade-in" style="animation-delay:0.02s">
+        <div class="avatar-ring"><span>DM</span></div>
+        <div>
+          <p class="eyebrow" style="margin-bottom:6px">Bengaluru, India</p>
+        </div>
+      </div>
+
+      <h1 class="name fade-in" style="animation-delay:0.08s">Deepak Ranjan <span class="highlight">Mahalik</span></h1>
+      <p class="role-line fade-in" style="animation-delay:0.14s">IT Service Delivery Leader &amp; Generative AI / Agentic AI Architect</p>
+
+      <div class="status-row fade-in" style="animation-delay:0.2s">
+        <span class="status-chip ops"><span class="dot"></span>Service Delivery <span class="label-muted">— 15+ yrs, operational</span></span>
+        <span class="status-chip ai"><span class="dot"></span>Generative AI &amp; Agentic Systems <span class="label-muted">— active</span></span>
+      </div>
+
+      <p class="summary fade-in" style="animation-delay:0.26s">
+        I lead global IT service operations at scale and build the Generative AI systems that are starting to change how that work gets done — RAG pipelines, agentic workflows, and LLM-driven support tooling, grounded in 15+ years of running mission-critical service delivery across banking, retail, and regulated industries.
+      </p>
+
+      <div class="badge-row fade-in" style="animation-delay:0.3s">
+        <span class="cred-badge">AWS Certified Solutions Architect</span>
+        <span class="cred-badge">EMC Certified Content Management Specialist</span>
+        <span class="cred-badge">B.Tech, Electronics &amp; Telecommunication</span>
+      </div>
+
+      <div class="hero-cta-row fade-in" style="animation-delay:0.34s">
+        <a href="#experience" class="btn btn-primary">View experience</a>
+        <a href="#" class="btn btn-ghost">Download CV ↓</a>
+      </div>
+
+      <div class="contact-row fade-in" style="animation-delay:0.38s">
+        <a href="mailto:Deepak.etc@gmail.com">Deepak.etc@gmail.com</a>
+        <a href="tel:+919741790919">+91 974 179 0919</a>
+        <a href="https://DeepakMahalik.com" target="_blank" rel="noopener">DeepakMahalik.com</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </div>
+
+  <div class="stats-strip">
+    <div class="stats-grid">
+      <div class="stat-cell"><div class="stat-num a">15+</div><div class="stat-label">Years in enterprise IT</div></div>
+      <div class="stat-cell"><div class="stat-num b">150+</div><div class="stat-label">FTEs led</div></div>
+      <div class="stat-cell"><div class="stat-num a">100+</div><div class="stat-label">IT services managed</div></div>
+      <div class="stat-cell"><div class="stat-num b">2</div><div class="stat-label">Professional certifications</div></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+
+    <section id="about">
+      <p class="section-label">About</p>
+      <h2 class="section-title">From content management to AI architecture</h2>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>I started my career at Accenture in 2008 configuring Enterprise Content Management systems for European medicine regulatory agencies — exacting, compliance-heavy work that shaped how I think about process, governance, and documentation.</p>
+          <p>Since 2016 at Tata Consultancy Services, I've moved from project and team leadership into running global service delivery at scale — currently leading a team of 150+ FTEs across 100+ IT services for a large global bank, covering everything from incident management to vendor transitions.</p>
+          <p>In parallel, I've been building hands-on Generative AI systems — RAG pipelines, agentic workflows, and LLM-integrated tooling — and looking for the practical intersection between disciplined service operations and what AI can actually automate well.</p>
+        </div>
+        <ul class="about-fact-list">
+          <li><span class="dotmark"></span><span>Bengaluru, India — with roots in Odisha</span></li>
+          <li><span class="dotmark"></span><span>B.Tech, Electronics &amp; Telecommunication — Orissa Engineering College, BPUT</span></li>
+          <li><span class="dotmark"></span><span>AWS Certified Solutions Architect (Feb 2023)</span></li>
+          <li><span class="dotmark"></span><span>EMC Certified Content Management Specialist (Nov 2015)</span></li>
+          <li><span class="dotmark"></span><span>Domain background in Banking, Retail, and Medicine &amp; Regulatory affairs</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="expertise">
+      <p class="section-label">Expertise</p>
+      <h2 class="section-title">What I work on</h2>
+      <p class="section-intro">Two disciplines that increasingly overlap: running enterprise IT service operations, and building the Generative AI systems that are starting to change how that work gets done.</p>
+      <div class="expertise-grid">
+        <div class="expertise-card">
+          <div class="expertise-icon">◆</div>
+          <h3>Generative AI &amp; agentic systems</h3>
+          <p>RAG pipeline design, LLM context management, and agentic workflows for retrieval, reasoning, and automation.</p>
+          <div class="tag-row"><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">LangSmith</span><span class="tag">MCP</span></div>
+        </div>
+        <div class="expertise-card">
+          <div class="expertise-icon">●</div>
+          <h3>IT service delivery &amp; operations</h3>
+          <p>Global team leadership, incident/problem/change management, governance, and reporting at enterprise scale.</p>
+          <div class="tag-row"><span class="tag">Scrum</span><span class="tag">Kanban</span><span class="tag">ITSM</span><span class="tag">Governance</span></div>
+        </div>
+        <div class="expertise-card">
+          <div class="expertise-icon">▲</div>
+          <h3>Cloud &amp; MLOps tooling</h3>
+          <p>Cloud-hosted services and the supporting infrastructure for AI applications, from compute to vector storage.</p>
+          <div class="tag-row"><span class="tag">AWS EC2</span><span class="tag">Docker</span><span class="tag">Flask</span><span class="tag">GitHub</span></div>
+        </div>
+        <div class="expertise-card">
+          <div class="expertise-icon">■</div>
+          <h3>Vector search &amp; retrieval</h3>
+          <p>Embedding-based retrieval and hybrid search design for grounding LLM responses in real data.</p>
+          <div class="tag-row"><span class="tag">Pinecone</span><span class="tag">FAISS</span><span class="tag">Chroma DB</span></div>
+        </div>
+        <div class="expertise-card">
+          <div class="expertise-icon">◆</div>
+          <h3>Enterprise content management</h3>
+          <p>Design, configuration, and support of ECM platforms for regulated, document-heavy industries.</p>
+          <div class="tag-row"><span class="tag">EMC Documentum</span><span class="tag">IBM CMOD</span><span class="tag">FileNet</span></div>
+        </div>
+        <div class="expertise-card">
+          <div class="expertise-icon">●</div>
+          <h3>Data &amp; business intelligence</h3>
+          <p>Reporting and visualization for stakeholder decision-making, from validation to governed publishing.</p>
+          <div class="tag-row"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">SQL / NoSQL</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <p class="section-label">How I work</p>
+      <h2 class="section-title">From service ownership to AI-assisted operations</h2>
+      <p class="section-intro">The same discipline applies whether I'm running a service transition or scoping a RAG pipeline.</p>
+      <div class="process-row">
+        <div class="process-step">
+          <span class="process-num">01</span>
+          <div><h3>Understand the operation</h3><p>Map current process, stakeholders, SLAs, and pain points before proposing any change — technical or organizational.</p></div>
+        </div>
+        <div class="process-step">
+          <span class="process-num">02</span>
+          <div><h3>Design the approach</h3><p>Define the governance model, tooling, and architecture — whether that's a vendor transition plan or a retrieval pipeline.</p></div>
+        </div>
+        <div class="process-step">
+          <span class="process-num">03</span>
+          <div><h3>Build and stabilize</h3><p>Implement with clear reporting and risk tracking, keeping stakeholders informed at every stage.</p></div>
+        </div>
+        <div class="process-step">
+          <span class="process-num">04</span>
+          <div><h3>Operate and support</h3><p>Own day-to-day health — incident response, change management, and continuous improvement.</p></div>
+        </div>
+        <div class="process-step">
+          <span class="process-num">05</span>
+          <div><h3>Look for AI leverage</h3><p>Identify where automation or a Generative AI system can measurably reduce manual effort without adding risk.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <p class="section-label">Experience</p>
+      <h2 class="section-title">Career timeline</h2>
+      <div class="timeline">
+        <div class="role">
+          <p class="role-dates">Jan 2020 — Present</p>
+          <h3 class="role-title">Service Delivery Manager</h3>
+          <p class="role-org">Tata Consultancy Services · Bengaluru, India</p>
+          <ul>
+            <li>Lead a team of 150+ FTEs delivering Level 2 IT support across 100+ IT services — planning, delivery, reporting, governance, risk assessment, issue resolution, and AI adoption.</li>
+            <li>Implemented Agile frameworks (Scrum, Kanban) that improved team productivity by 20%.</li>
+            <li>Led end-to-end transition of IT services to TCS from multiple vendors for a large global bank, including planning, budgeting, resource onboarding, knowledge transition, and stabilization.</li>
+            <li>Drove AI adoption within service operations, identifying where Generative AI and automation could reduce manual effort and improve resolution times.</li>
+          </ul>
+        </div>
+        <div class="role">
+          <p class="role-dates">Jun 2016 — Dec 2019</p>
+          <h3 class="role-title">Project Manager / Team Lead</h3>
+          <p class="role-org">Tata Consultancy Services · Bengaluru, India</p>
+          <ul>
+            <li>Led a global team delivering 24/7 production support, application enhancements, and technical documentation.</li>
+            <li>Managed end-to-end content operations — files, reports, and KYC documentation — for Retail, Investment Banking, Loans, and Business Partner Financing.</li>
+            <li>Provided production support and Incident/Problem/Change Management for mission-critical, complex systems.</li>
+            <li>Managed Power BI reporting, including data validation, governed publishing, refresh scheduling, and stakeholder demo prototypes.</li>
+          </ul>
+        </div>
+        <div class="role">
+          <p class="role-dates">Aug 2008 — May 2016</p>
+          <h3 class="role-title">Content Management Specialist</h3>
+          <p class="role-org">Accenture Services · Bengaluru, India</p>
+          <ul>
+            <li>Designed, implemented, and configured ECM systems using EMC Documentum for major European and Danish Medicine Regulatory Agencies.</li>
+            <li>Delivered support and enhancement work — coding and documentation — for Pharmacovigilance, Process Licensing, Product Licensing, and Clinical Trial processes.</li>
+            <li>Executed application upgrades and a 3 TB data migration using specialized ECM migration tools.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <p class="section-label">Projects</p>
+      <h2 class="section-title">Selected builds</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h3 class="project-title">StudyNotes — AI-powered personal knowledge management</h3>
+          <p class="project-meta">Full-stack developer &amp; AI engineer</p>
+          <ul>
+            <li>Built a study assistant pairing an interactive mind-map editor with a RAG chatbot for natural-language queries over personal notes.</li>
+            <li>Designed a hybrid RAG pipeline — dense vector search (sentence-transformers all-MiniLM-L6-v2) fused with BM25 lexical search via Reciprocal Rank Fusion, re-ranked with a cross-encoder.</li>
+            <li>Engineered hierarchy-aware document ingestion with container, parent-path, and composite-branch enrichment to solve the cold-start problem for sparse notes.</li>
+            <li>Integrated Google Gemini (gemini-2.5-flash) via LangChain with custom prompting to prevent hallucination on domain-specific content.</li>
+            <li>Built a TTL-based query cache and incremental ingestion pipeline that auto-triggers on every save.</li>
+          </ul>
+          <div class="stack-row">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">Flask</span>
+            <span class="stack-tag alt">Qdrant</span>
+            <span class="stack-tag">LangChain</span>
+            <span class="stack-tag alt">Gemini</span>
+            <span class="stack-tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <h3 class="project-title">Incident &amp; event resolution using RAG over knowledge base</h3>
+          <p class="project-meta">AI engineering manager</p>
+          <ul>
+            <li>Designed a RAG pipeline to accelerate incident (INC &amp; Event) resolution using enterprise KB articles.</li>
+            <li>Automated KB retrieval using INC keywords and template numbers; applied GPT-4 as the reasoning engine for solution generation.</li>
+            <li>Built dynamic KB re-ingestion so new or updated entries stayed available to the pipeline automatically.</li>
+            <li>Reduced mean time to resolution (MTTR) and improved troubleshooting accuracy, establishing a scalable framework for AI-driven support.</li>
+          </ul>
+          <div class="stack-row">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag alt">Pinecone</span>
+            <span class="stack-tag">OpenAI Embeddings</span>
+            <span class="stack-tag alt">GPT-4</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="toolbox">
+      <p class="section-label">Toolbox</p>
+      <h2 class="section-title">Technical skills</h2>
+      <div class="toolbox-grid">
+        <div class="toolbox-card">
+          <h3>Generative AI &amp; frameworks</h3>
+          <div class="tag-row">
+            <span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">LangSmith</span><span class="tag">MCP</span><span class="tag">LLM Fine-Tuning</span><span class="tag">Prompt Engineering</span>
+          </div>
+        </div>
+        <div class="toolbox-card">
+          <h3>Programming &amp; data</h3>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Java (Core)</span><span class="tag">SQL</span><span class="tag">NoSQL</span><span class="tag">Pinecone</span><span class="tag">FAISS</span><span class="tag">Chroma DB</span>
+          </div>
+        </div>
+        <div class="toolbox-card">
+          <h3>Cloud &amp; tools</h3>
+          <div class="tag-row">
+            <span class="tag">AWS (EC2)</span><span class="tag">Docker</span><span class="tag">GitHub</span><span class="tag">Flask</span><span class="tag">Tableau</span><span class="tag">Power BI</span>
+          </div>
+        </div>
+        <div class="toolbox-card">
+          <h3>Content management &amp; delivery</h3>
+          <div class="tag-row">
+            <span class="tag">EMC Documentum</span><span class="tag">IBM CMOD</span><span class="tag">FileNet</span><span class="tag">Scrum</span><span class="tag">Kanban</span><span class="tag">Stakeholder Mgmt</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <p class="section-label">Credentials</p>
+      <h2 class="section-title">Certifications &amp; education</h2>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div class="cert-icon">AWS</div>
+          <div>
+            <h3>AWS Certified Solutions Architect</h3>
+            <p>Amazon Web Services</p>
+            <span class="cert-date">Feb 2023</span>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">EMC</div>
+          <div>
+            <h3>Content Management Specialist</h3>
+            <p>EMC — strategic and practical management of enterprise digital information</p>
+            <span class="cert-date">Nov 2015</span>
+          </div>
+        </div>
+        <div class="cert-card" style="grid-column:1 / -1;">
+          <div class="cert-icon">B.T</div>
+          <div>
+            <h3>Bachelor of Technology, Electronics &amp; Telecommunication</h3>
+            <p>Orissa Engineering College, Biju Patnaik University of Technology (BPUT) — Bhubaneswar, Odisha, India</p>
+            <span class="cert-date">Aug 2004 — May 2008</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <p class="section-label">Testimonials</p>
+      <h2 class="section-title">What colleagues say</h2>
+      <p class="section-intro">Reserved for quotes from managers, stakeholders, or teammates — add real ones when you have them.</p>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <p class="testi-quote">"Add a short quote here from a manager or stakeholder about working with you."</p>
+          <p class="testi-who">— Name, Title, Company</p>
+          <span class="placeholder-note">Placeholder — replace before publishing</span>
+        </div>
+        <div class="testi-card">
+          <p class="testi-quote">"Add a second quote here — a peer or direct report perspective works well alongside a manager's."</p>
+          <p class="testi-who">— Name, Title, Company</p>
+          <span class="placeholder-note">Placeholder — replace before publishing</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing">
+      <p class="section-label">Writing</p>
+      <h2 class="section-title">Notes &amp; talks</h2>
+      <p class="section-intro">A place for articles, internal write-ups, or talks you've given — add them as you publish.</p>
+      <div class="writing-grid">
+        <div class="write-card"><h3>Add an article title</h3><p>Short description of what it covers.</p></div>
+        <div class="write-card"><h3>Add an article title</h3><p>Short description of what it covers.</p></div>
+        <div class="write-card"><h3>Add an article title</h3><p>Short description of what it covers.</p></div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <p class="section-label">FAQ</p>
+      <h2 class="section-title">Common questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What does your day-to-day role involve?</summary>
+          <p>I lead a global service delivery team supporting 100+ IT services for a large bank — that spans planning, incident and change management, governance, reporting, and stakeholder management, plus identifying where automation or AI can improve how the team operates.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you work hands-on with Generative AI, or is that separate from your day job?</summary>
+          <p>Both. My core role is IT service delivery leadership, and alongside it I build Generative AI systems — RAG pipelines, agentic workflows, and LLM-integrated tools — as personal and applied projects, with an eye toward bringing that capability into service operations.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What's your background before TCS?</summary>
+          <p>I spent almost eight years at Accenture as a Content Management Specialist, designing and supporting Enterprise Content Management systems for European medicine regulatory agencies — highly regulated, documentation-heavy work.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Are you open to speaking, mentoring, or networking conversations?</summary>
+          <p>Yes — feel free to reach out by email if you'd like to connect on IT service management, Generative AI, or career topics.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How can I get in touch?</summary>
+          <p>Email is the most reliable way — Deepak.etc@gmail.com — or connect via LinkedIn. Contact details are also in the section below.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact">
+      <p class="section-label">Contact</p>
+      <h2 class="section-title">Get in touch</h2>
+      <div class="contact-grid">
+        <div>
+          <div class="contact-info-list">
+            <div class="contact-info-row">
+              <span class="contact-info-label">Location</span>
+              <span class="contact-info-value">Bengaluru, India</span>
+            </div>
+            <div class="contact-info-row">
+              <span class="contact-info-label">Email</span>
+              <span class="contact-info-value"><a href="mailto:Deepak.etc@gmail.com">Deepak.etc@gmail.com</a></span>
+            </div>
+            <div class="contact-info-row">
+              <span class="contact-info-label">Phone</span>
+              <span class="contact-info-value"><a href="tel:+919741790919">+91 974 179 0919</a></span>
+            </div>
+            <div class="contact-info-row">
+              <span class="contact-info-label">Website</span>
+              <span class="contact-info-value"><a href="https://DeepakMahalik.com" target="_blank" rel="noopener">DeepakMahalik.com</a></span>
+            </div>
+            <div class="contact-info-row">
+              <span class="contact-info-label">Elsewhere</span>
+              <span class="contact-info-value"><a href="#" target="_blank" rel="noopener">LinkedIn</a> · <a href="#" target="_blank" rel="noopener">GitHub</a></span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <form onsubmit="return false;">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" type="text" placeholder="Your name">
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" type="email" placeholder="you@company.com">
+            </div>
+            <div class="field">
+              <label for="f-msg">Message</label>
+              <textarea id="f-msg" placeholder="What would you like to talk about?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="border:none; cursor:pointer;">Send message</button>
+            <p class="form-note">This form is a visual template — connect it to a service like Formspree, or replace it with a mailto: link, before publishing.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <p class="footer-note">Deepak Ranjan Mahalik — Bengaluru, India — Deepak.etc@gmail.com</p>
+      <a href="#top" class="to-top">Back to top ↑</a>
+    </div>
+  </footer>
+</main>
+
+</body>
+</html>
